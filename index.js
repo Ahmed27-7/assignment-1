@@ -1,38 +1,47 @@
 // 1
 
-// let x = "123"
-// let y = Number(x)
-// let z = 7+y
-// console.log(z);
+// let x = "123";
+// let y = Number(x);
+// function calc() {
+//         console.log(y + 7);
+// }
+// calc();
 
 //1  Another Answer
 
 // let x = Number("123");
-// let z = 7 + x;
-// console.log(z);
+// function calc() {
+//         console.log(y + 7);
+// }
+// calc();
 
 // --------------------------------------------------------------------
 
 //2
 
 // let x = 0;
-// if ((x == 0)) {
-//   console.log("invalid");
-// }else{
+// function check() {
+//   if (x == 0) {
+//     console.log("invalid");
+//   } else {
 //     console.log("not invalid");
-
+//   }
 // }
+// check();
 
 // --------------------------------------------------------------------
 
 //3
 
-// for (let i = 1; i <= 10; i++) {
-//   if (i %2 == 0) {
-//     continue;
+// function oddNumber() {
+//   for (let i = 1; i <= 10; i++) {
+//     if (i % 2 == 0) {
+//       continue;
+//     }
+//     console.log(i);
 //   }
-//   console.log(i);
 // }
+// oddNumber();
 
 // --------------------------------------------------------------------
 
@@ -52,8 +61,10 @@
 
 // let x = [1, 2, 3];
 // let y = [4, 5, 6];
-// let z = [...x, ...y];
-// console.log(z);
+// function z() {
+//   console.log([...x, ...y]);
+// }
+// z();
 
 // --------------------------------------------------------------------
 
@@ -70,37 +81,44 @@
 // };
 // let numOfDay = 3;
 
-// switch (numOfDay) {
-//   case 1:
-//     console.log(days[1]);
-//     break;
-//   case 2:
-//     console.log(days[2]);
-//     break;
-//   case 3:
-//     console.log(days[3]);
-//     break;
-//   case 4:
-//     console.log(days[4]);
-//     break;
-//   case 5:
-//     console.log(days[5]);
-//     break;
-//   case 6:
-//     console.log(days[6]);
-//     break;
-//   case 7:
-//     console.log(days[7]);
-//     break;
+// function nameOfDay() {
+//   switch (numOfDay) {
+//     case 1:
+//       console.log(days[1]);
+//       break;
+//     case 2:
+//       console.log(days[2]);
+//       break;
+//     case 3:
+//       console.log(days[3]);
+//       break;
+//     case 4:
+//       console.log(days[4]);
+//       break;
+//     case 5:
+//       console.log(days[5]);
+//       break;
+//     case 6:
+//       console.log(days[6]);
+//       break;
+//     case 7:
+//       console.log(days[7]);
+//       break;
+//   }
 // }
+// nameOfDay();
+
+//وممكن ماحطش variable لرقم اليوم واحط parameter لل function اسمها numOfDay ولما اجى اعمل call لل function اكتب جوه ال call رقم اليوم
 
 // --------------------------------------------------------------------
 
 //7
 
-// let char = ["a", "ab", "abc"];
-// let itemLength = char.map((item) => item.length);
-// console.log(itemLength);
+// // let char = ["a", "ab", "abc"];
+// function length(char) {
+//   console.log(char.map((item) => item.length));
+// }
+// length( ["a", "ab", "abc"]);
 
 // --------------------------------------------------------------------
 //8
@@ -128,6 +146,17 @@
 
 // --------------------------------------------------------------------
 
+//10
+
+// let person = { name: "john", age: 20 };
+
+// function personInfo({ name, age }) {
+//   console.log(name, "is", age, "years old");
+// }
+// personInfo(person);
+
+// --------------------------------------------------------------------
+
 //11
 
 // function sum(n1,n2,n3,n4,n5) {
@@ -136,6 +165,33 @@
 // }
 
 // sum(1,2,3,4,5)
+
+// --------------------------------------------------------------------
+
+//12
+
+// function x(degree) {
+//   return new Promise((resolve, rejact) => {
+//     setTimeout(() => {
+//       if (degree >= 50) {
+//         resolve("success");
+//       } else {
+//         rejact("failure");
+//       }
+//     }, 3000);
+//   });
+// }
+// async function y() {
+//   let result = await x(70)
+//     .then((message) => {
+//       return message;
+//     })
+//     .catch((message) => {
+//       return message;
+//     });
+//   console.log(result);
+// }
+// y();
 
 // --------------------------------------------------------------------
 
